@@ -2,7 +2,7 @@
   const cards = window.ATLAS_CARDS || [];
   const content = document.getElementById('content');
   const params = new URLSearchParams(location.search);
-  let language = params.get('lang') === 'tt' ? 'tt' : 'ru';
+  let language = params.get('lang') === 'tt' ? 'tt' : params.get('lang') === 'ru' ? 'ru' : document.documentElement.lang === 'tt' ? 'tt' : 'ru';
   const selected = cards.find(card => card.id === params.get('letter'));
 
   const words = {
