@@ -4,7 +4,10 @@
   const isReady = card => Boolean(card.elements && card.practice);
   const readyIndices = cards.flatMap((card, index) => isReady(card) ? [index] : []);
   const readyCards = readyIndices.map(index => cards[index]);
-  const places = window.MAKHRAJ_REVIEW.places.filter(place => readyCards.some(card => card.source.tableRow === place.number));
+  const places = [...new Map(readyCards.map(card => [card.source.tableRow, {
+    number: card.source.tableRow,
+    term: card.term,
+  }])).values()].sort((a, b) => a.number - b.number);
   const initialIndex = cards.findIndex(card => card.letter === "ض" && isReady(card));
   const state = {view: "cards", language: "ru", selected: initialIndex >= 0 ? initialIndex : readyIndices[0], place: 8};
   const $ = id => document.getElementById(id);
