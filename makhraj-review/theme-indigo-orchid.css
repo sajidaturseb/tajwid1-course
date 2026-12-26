@@ -1,0 +1,48 @@
+/* Colors follow the previously approved "Индиго и орхидея" palette. */
+:root{color:#292249;background:#dcdaf4}
+.panel{background:#fcfaff;border-color:#bcb2e8;box-shadow:0 12px 30px #302b761a}
+.cover{background:radial-gradient(circle at 86% 22%,#8568cc 0%,transparent 40%),linear-gradient(120deg,#292869,#4d388f 65%,#7450ad);border:2px solid #f4a185;box-shadow:0 14px 32px #302b7650}
+.cover-frame{background:transparent;border-color:#e5b3e8;outline-color:#ffd1b6}
+.cover .eyebrow,.cover .cover-sub,.cover .cover-foot{color:#f8e9ff}
+.cover h1{color:#fff}.cover h1 span{color:#ffc19e}
+.cover-foot{border-color:#e5b3e8}
+.rings i{border-color:#e5b3e8}
+.kicker{color:#6845aa}
+.intro h2,.section-heading h2{color:#2e2a70}
+.intro p:last-child,.section-help{color:#504b6d}
+.toolbar-label{color:#5e4d8c}
+.segmented button,.pager button{background:#eae0fa;border-color:#ac9cd9;color:#322a76}
+.segmented button.active{background:#413090;border-color:#413090;color:#fff}
+.letter-picker button{background:#eacdf8;border-color:#a888d0;color:#322a76}
+.letter-picker button:nth-child(3n){background:#d4dbfb;border-color:#8f9bd9}
+.letter-picker button.active{background:#413090;border-color:#413090;color:#fff;box-shadow:inset 0 0 0 2px #f4a185}
+.letter-picker button:hover{border-color:#7450ad}
+.letter-picker button.pending,.letter-picker button.pending:nth-child(3n){background:#f3eef8;border-color:#c8bfd9;color:#615979;cursor:default}
+.letter-picker button.pending:hover{border-color:#c8bfd9;filter:none}
+.letter-card{background:#fcfaff;border-color:#bcb2e8;box-shadow:0 12px 30px #302b7617}
+.letter-visual{background:linear-gradient(145deg,#d9d3ff,#ebc8ee);border-color:#bcb2e8}
+.letter-symbol{color:#322a76}
+.letter-visual img{border-color:#ac9cd9}
+.image-note,.source,.pager span{color:#5e5a80}
+.card-top h3{color:#302873}.number{color:#a145a5}
+.lang-box{background:#f4d9f3;border-color:#d4a3da}
+.lang-box.tt{background:#dce7ff;border-color:#9bb2e5}
+.lang-box h4{color:#7d3789}.lang-box.tt h4{color:#365695}
+.field-label{color:#5e5a80}.term-name{color:#302873}
+.description{border-color:#c7bce4}
+.nasal{background:#e7e2fa;border-color:#7656c4}.nasal strong{color:#443083}
+.lesson-detail{border-color:#c2b5e5}
+.place-button{background:#eae0fa;border-color:#b7a4e0}
+.place-button:nth-child(3n+1){background:#f4d9f3;border-color:#d4a3da}
+.place-button:nth-child(3n){background:#dce7ff;border-color:#9bb2e5}
+.place-button.active{background:#413090;border-color:#413090;color:#fff}
+.place-button.active strong,.place-button.active span{color:#fff}
+.place-button strong{color:#302873}.place-button span{color:#5e5a80}
+.place-result-header{background:#e7e2fa;color:#302873}
+.all-row{background:#fcfaff;border-color:#bcb2e8}
+.all-row.pending{background:#f6f3fa}
+.pending-note{color:#5e5a80;font-size:18px;font-weight:700}
+.all-letter{background:#e7e2fa;color:#322a76}
+.all-column h3{color:#7d3789}.all-column.tt h3{color:#365695}
+.all-open{color:#51369c}.all-open:hover{color:#a145a5}
+footer{color:#50428f}

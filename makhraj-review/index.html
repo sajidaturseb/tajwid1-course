@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174a45">
+  <title>Буква и её махрадж · Интерактивный тренажёр</title>
+  <meta name="description" content="Интерактивный тренажёр по махраджам арабских букв. Полное описание места образования звука на русском и татарском языках.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Буква и её махрадж · Интерактивный тренажёр">
+  <meta property="og:description" content="Изучите махрадж арабской буквы и проверьте себя. Русский и татарский языки.">
+  <meta property="og:image" content="https://sajidaturseb.github.io/tajwid1-course/makhraj-review/cover-makhraj-v1.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sajidaturseb.github.io/tajwid1-course/makhraj-review/cover-makhraj-v1.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme-indigo-orchid.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="cover" id="top">
+      <div class="cover-frame">
+        <p class="eyebrow">АЛЬ-ВАКТ · УЧЕБНОЕ ПОСОБИЕ</p>
+        <div class="cover-main">
+          <div>
+            <h1>Буква и её<br><span>махрадж</span></h1>
+            <p class="cover-sub">Места образования арабских звуков</p>
+          </div>
+          <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <p class="cover-foot">Интерактивный тренажёр · Русский / Татарча</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro panel">
+        <p class="kicker">БУКВА И ЕЁ МАХРАДЖ</p>
+        <h2>Изучите место образования — проверьте себя</h2>
+        <p>Выберите букву, рассмотрите все части её махраджа, затем закройте разбор и ответьте на вопросы по памяти.</p>
+      </section>
+
+      <div class="toolbar panel" aria-label="Управление справочником">
+        <div class="toolbar-part">
+          <span class="toolbar-label">Вид</span>
+          <div class="segmented" id="viewButtons">
+            <button type="button" data-view="cards" class="active">По буквам</button>
+            <button type="button" data-view="places">По махраджам</button>
+            <button type="button" data-view="all">Все 29 букв</button>
+          </div>
+        </div>
+        <div class="toolbar-part">
+          <span class="toolbar-label">Язык</span>
+          <div class="segmented" id="languageButtons">
+            <button type="button" data-language="ru" class="active">Русский</button>
+            <button type="button" data-language="tt">Татарча</button>
+          </div>
+        </div>
+      </div>
+
+      <section id="cardsView" class="section-view" aria-labelledby="lettersTitle">
+        <div class="section-heading"><p class="kicker">БУКВЫ</p><h2 id="lettersTitle">Выберите букву</h2></div>
+        <p class="section-help" id="letterStatus"></p>
+        <div id="letterPicker" class="letter-picker" aria-label="Буквы"></div>
+        <div id="selectedCard"></div>
+        <div class="pager" aria-label="Переход между буквами">
+          <button type="button" id="prevLetter">← Предыдущая</button>
+          <span id="position"></span>
+          <button type="button" id="nextLetter">Следующая →</button>
+        </div>
+      </section>
+
+      <section id="placesView" class="section-view" aria-labelledby="placesTitle" hidden>
+        <div class="section-heading"><p class="kicker">МЕСТА ПРОИЗНОШЕНИЯ</p><h2 id="placesTitle">Махраджи этих букв</h2></div>
+        <p class="section-help">Выберите место образования, чтобы увидеть относящиеся к нему буквы.</p>
+        <div id="placeList" class="place-list"></div>
+        <div id="placeResult"></div>
+      </section>
+
+      <section id="allView" class="section-view" aria-labelledby="allTitle" hidden>
+        <div class="section-heading"><p class="kicker">КРАТКИЙ ОБЗОР</p><h2 id="allTitle">Все 29 букв</h2></div>
+        <p class="section-help">Полный разбор открывается у готовых букв. Остальные готовятся.</p>
+        <div id="allList" class="all-list"></div>
+      </section>
+    </main>
+
+    <footer>Аль-Вакт · Буква и её махрадж</footer>
+  </div>
+</body>
+</html>
