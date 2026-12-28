@@ -162,8 +162,8 @@
     const picker = $("letterPicker");
     picker.replaceChildren();
     $("letterStatus").textContent = state.language === "ru"
-      ? `Все ${cards.length} букв на месте. Полный разбор пока открыт для ${readyCards.length}; остальные готовятся.`
-      : `Барлык ${cards.length} хәреф тә исемлектә. Әлегә ${readyCards.length} хәрефнең тулы аңлатмасы ачыла; калганнары әзерләнә.`;
+      ? `Все ${cards.length} букв открыты: изучите махрадж и проверьте себя.`
+      : `Барлык ${cards.length} хәреф тә ачык: мәхраҗны өйрәнегез һәм үзегезне тикшерегез.`;
     cards.forEach((card, index) => {
       const ready = isReady(card);
       const button = node("button", index === state.selected ? "active" : ready ? "" : "pending", card.letter);
